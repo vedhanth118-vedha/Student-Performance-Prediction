@@ -62,16 +62,6 @@ The model predicts one of the following:
 
 ---
 
-## 📸 Screenshots
-
-### Student Input Form
-![Input Form](screenshots/input_form.png)
-
-### Prediction Result and Accuracy Comparison
-![Prediction Result](screenshots/prediction_result.png)
-
----
-
 ## ▶️ How to Run
 
 ### Install Libraries
@@ -97,6 +87,16 @@ Open your browser and visit:
 ```
 http://127.0.0.1:5000
 ```
+
+---
+
+## 📸 Screenshots
+
+### Student Input Form
+![Input Form](screenshots/input_form.png)
+
+### Prediction Result and Accuracy Comparison
+![Prediction Result](screenshots/prediction_result.png)
 
 ---
 
